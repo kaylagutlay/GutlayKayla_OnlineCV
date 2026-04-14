@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayla Gutlay | Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="resume-wrapper">
+
+    <header id="home-hero" class="hero-section card-box">
+        <div class="hero-content">
+            <p class="hero-greeting">Hi There!</p>
+            <h1 class="hero-name">I'M <span class="highlighted-name">KAYLA M. GUTLAY</span></h1>
+            <p class="hero-subtitle">IT Student | Aspiring IT Support & Administrative Professional</p>
+            <p class="hero-text">
+                I am an IT student with experience in administrative support, data encoding, and documentation through my internship. I am dependable, detail-oriented, and eager to learn in a professional environment.
+            </p>
+            <a href="#" class="cta-button" onclick="knowMeMore(); return false;">Know Me More</a>
+        </div>
+        <div class="hero-portrait-holder">
+            <img src="image/profile.png" alt="Kayla Gutlay Profile" class="hero-img">
+        </div>
+    </header>
+
+    <main class="main-resume-container card-box">
+        
+        <aside class="sidebar-main">
+            <div class="sidebar-portrait-container">
+                <img src="image/profile.png" alt="Kayla Gutlay" class="sidebar-img">
+            </div>
+            
+            <nav>
+                <ul class="sidebar-menu-list">
+                    <li><a href="#" onclick="scrollToHome(); return false;">Home</a></li>
+                    <li><a href="#" id="link-about-me" class="active" onclick="showSection('about-me', this); return false;">About Me</a></li>
+                    <li><a href="#" onclick="showSection('education', this); return false;">Education</a></li>
+                    <li><a href="#" onclick="showSection('pre-professional', this); return false;">Experience</a></li>
+                    <li><a href="#" onclick="showSection('tech-skills', this); return false;">Technical Skills</a></li>
+                    <li><a href="#" onclick="showSection('soft-skills', this); return false;">Soft Skills</a></li>
+                    <li><a href="#" onclick="showSection('academic-projects', this); return false;">Academic Project</a></li>
+                    <li><a href="#" onclick="showSection('certificates', this); return false;">Certificates</a></li>
+                    <li><a href="#" id="link-contact" onclick="showSection('contact', this); return false;">Contact</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="content-display-area">
+
+            <section id="about-me" class="interactive-section active">
+                <header class="section-header"><h2>About Me</h2></header>
+                <div class="text-block">
+                    <p>I am a Bachelor of Science in Information Technology student with internship experience at the Department of Information and Communications Technology (DICT), where I assisted in administrative tasks, data encoding, and field operations.</p>
+                    <p>I have foundational knowledge in using Microsoft Office and Google Workspace for documentation and data handling. I am dependable, detail-oriented, and eager to learn. I am seeking opportunities in IT support, administrative assistance, or entry-level roles where I can grow professionally.</p>
+                </div>
+            </section>
+
+            <section id="education" class="interactive-section">
+                <header class="section-header"><h2>Education</h2></header>
+                <div class="timeline-container">
+                    <div class="card timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <span class="key-detail">Sorsogon State University - Bulan Campus | 2022 - 2026</span>
+                        <p>• Candidate for Latin Honors (Magna Cum Laude)</p>
+                    </div>
+                    <div class="card timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>General Academic Strand (GAS)</h3>
+                        <span class="key-detail">Alcoba National High School | 2020 - 2022</span>
+                    </div>
+                    <div class="card timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3>Junior High School</h3>
+                        <span class="key-detail">Alcoba National High School | 2016 - 2020</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="pre-professional" class="interactive-section">
+                <header class="section-header"><h2>Experience</h2></header>
+                <div class="card-list">
+                    <div class="card">
+                        <h3>Support Staff (Intern)</h3>
+                        <span class="key-detail">Department of Information and Communications Technology | 2026 - Present</span>
+                        <p>• Assisted in administrative tasks including data encoding and document organization.</p>
+                        <p>• Used Google Docs and Sheets for data entry and record management.</p>
+                        <p>• Supported field activities and logistics coordination.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Resource Speaker</h3>
+                        <span class="key-detail">Department of Information and Communications Technology | Feb 12, 2026</span>
+                        <p>• Presented the eGovPH App to local government employees.</p>
+                        <p>• Guided participants in using the application effectively.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tech-skills" class="interactive-section">
+                <header class="section-header"><h2>Technical Skills</h2></header>
+                <div class="skills-grid">
+                    <span class="skill-tag">Microsoft Word</span>
+                    <span class="skill-tag">Microsoft PowerPoint</span>
+                    <span class="skill-tag">Google Docs & Sheets</span>
+                    <span class="skill-tag">Canva</span>
+                    <span class="skill-tag">Internet Research</span>
+                    <span class="skill-tag">File Management</span>
+                </div>
+            </section>
+
+            <section id="soft-skills" class="interactive-section">
+                <header class="section-header"><h2>Soft Skills</h2></header>
+                <div class="skills-grid">
+                    <span class="skill-tag">Quick Learner</span>
+                    <span class="skill-tag">Adaptable</span>
+                    <span class="skill-tag">Communicative</span>
+                    <span class="skill-tag">Dependable</span>
+                    <span class="skill-tag">Cooperative</span>
+                    <span class="skill-tag">Time Management</span>
+                </div>
+            </section>
+
+            <section id="academic-projects" class="interactive-section">
+                <header class="section-header"><h2>Academic Project</h2></header>
+                <div class="card">
+                    <h3>Centralized Church Management System for Jesus is Lord Church, Sorsogon</h3>
+                    <span class="key-detail">Project Leader | 2025</span>
+                    <p>• Led the team by facilitating communication, assigning tasks, and keeping the project aligned with its objectives.</p>
+                    <p>• Managed the creation of the project manuscript and research paper to meet required standards.</p>
+                </div>
+            </section>
+
+            <section id="certificates" class="interactive-section">
+                <header class="section-header"><h2>Certificates</h2></header>
+                <div class="certificates-grid">
+                    <div class="cert-card" onclick="openModal('image/digital_cert.jpg')">
+                        <div class="cert-img-holder">
+                            <img src="image/digital_cert.jpg" alt="Certificate">
+                            <div class="cert-overlay">Click to Expand</div>
+                        </div>
+                        <p>Digital Content & Collaboration</p>
+                    </div>
+                    <div class="cert-card" onclick="openModal('image/excel_cert.jpg')">
+                        <div class="cert-img-holder">
+                            <img src="image/excel_cert.jpg" alt="Certificate">
+                            <div class="cert-overlay">Click to Expand</div>
+                        </div>
+                        <p>Microsoft Excel Fundamentals</p>
+                    </div>
+                    <div class="cert-card" onclick="openModal('image/first_sem.png')">
+                        <div class="cert-img-holder">
+                            <img src="image/first_sem.png" alt="Certificate">
+                            <div class="cert-overlay">Click to Expand</div>
+                        </div>
+                        <p>Certificate of Merit (1st Sem)</p>
+                    </div>
+                    <div class="cert-card" onclick="openModal('image/sec_sem.png')">
+                        <div class="cert-img-holder">
+                            <img src="image/sec_sem.png" alt="Certificate">
+                            <div class="cert-overlay">Click to Expand</div>
+                        </div>
+                        <p>Certificate of Merit (2nd Sem)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="interactive-section">
+                <header class="section-header"><h2>Contact Info</h2></header>
+                <div class="card">
+                    <p><strong>Address:</strong> San Isidro, Bulan, Sorsogon</p>
+                    <p><strong>Email:</strong> kaylagutlay@gmail.com</p>
+                    <p><strong>Phone:</strong> (+63) 977 319 3901</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+
+<div id="certModal" class="modal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="expandedImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
